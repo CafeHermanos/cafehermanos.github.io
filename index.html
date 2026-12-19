@@ -92,6 +92,25 @@ body {
 }
 
 .instagram-link{display:inline-flex;align-items:center;gap:6px;color:var(--gold2);text-decoration:none}.instagram-icon{width:16px;height:16px;flex:0 0 16px;display:block}.instagram-link:hover{color:var(--gold)}
+
+/* Seamless logo blend: pure black around the entire header */
+html, body {
+  background-color: #080808 !important;
+}
+body {
+  background-image:
+    radial-gradient(ellipse at 50% 100%, rgba(166,119,42,.16), transparent 36rem),
+    linear-gradient(180deg, #080808 0%, #080808 680px, #100e09 980px, #0b0906 100%) !important;
+}
+header, .logo {
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+nav {
+  background: rgba(8,8,8,.97) !important;
+}
+
 </style>
 </head>
 <body>
